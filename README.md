@@ -91,7 +91,7 @@ Portfolio optimization; decision theory; asset pricing; time-inconsistency
 <hr width="100%">
 
 ### **Visitings**
-<li>University of Lausanne, Switzerland - Department of Actuarial Science, invited by Prof. Yevhen Havrylenko, 12/2025 (1 week)  </li>
+<li>University of Lausanne, Switzerland - Department of Actuarial Science, invited by Prof. Yevhen Havrylenko, 12/2025 (1 week) | 12/2026 (1 week) </li>
 <li>Johannes Kepler University Linz, Austria - Institute of Financial Mathematics and Applied Number Theory, invited by Prof. Sascha Desmettre, 06/2024 (2 weeks)  </li>
 <li>Chinese University of Hong Kong, Hong Kong SAR - Department of Systems Engineering and Engineering Management, invited by Prof. Xuedong He, 06/2022 (2 weeks)  </li>
 <li>University of Konstanz, Germany - Department of Mathematics, invited by Prof. Michael Kupper and Stephan Eckstein, 09/2019 - 10/2019 (6 weeks) </li>
@@ -99,6 +99,7 @@ Portfolio optimization; decision theory; asset pricing; time-inconsistency
 <hr width="100%">
 
 ### **Talks and presentations**
+<li>Research seminar, University of Lausanne, Lausanne, Switzerland, 12/2026</li>
 <li>Bachelier World Congress, University of Bologna, Bologna, Italy, 07/2026</li>
 <li>Quantitative Finance Conference, National University of Singapore, Singapore, 06/2026</li>
 <li> AMaMef Conference, University of Verona, Verona, Italy, 06/2025</li>
