@@ -154,7 +154,7 @@ Methodology and Computing in Applied Probability, Finance, IEEE Transactions on 
 ### **Miscellaneous**
 
 <li>Languages</li>
-&emsp; Italian (native), English (fluent), French (intermediate, but rusty)
+&emsp; Italian (native), English (fluent), French (intermediate), Icelandic (beginner)
 
 <li>Passions and hobbies</li>
 &emsp; I enjoy fine dining and culinary travel. I like Tom Waits, German Rieslings and apple pie. I also play table tennis in the Icelandic national league.  
